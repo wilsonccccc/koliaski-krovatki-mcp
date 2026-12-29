@@ -1,4 +1,6 @@
 # Коляски-Кроватки · Baby Store
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vchernega-koliaski-krovatki-mcp-880043e2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vchernega-koliaski-krovatki-mcp-880043e2)
+
 
 Search public stroller, crib and car seat listings at www.koliaski-krovatki.ru by budget and practical needs. Prices are in RUB.
 
